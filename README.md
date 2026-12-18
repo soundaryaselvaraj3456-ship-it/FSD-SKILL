@@ -1,4 +1,4 @@
-# Smart Student Academic Course Management and Personalized Learning Progress Monitoring System
+# Student Course Management and Learning Progress Tracking System
 
 ## Project Overview
 
